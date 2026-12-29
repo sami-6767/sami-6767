@@ -1,13 +1,11 @@
 ## Hey, I'm Sami 👋
 
-I make AI video ads for product brands.
+I'm into AI and marketing.
 
-And when something on my PC annoys me,
+And I LOVE building things, so I keep making little projects of my own.
 
-I build a little tool to fix it.
-
-Like [MicPause](https://github.com/sami-6767/MicPause). It goes quiet while you talk into your mic, then brings the sound right back.
+You can see some of them below 👇
 
 **Wanna see my work?** [Here's my portfolio](https://sami-marketing-portfolio.vercel.app)
 
-**Got a product that needs an ad?** [DM me on LinkedIn](https://www.linkedin.com/in/nazmul-hasan-sami-ai-marketing)
+**Wanna chat?** [DM me on LinkedIn](https://www.linkedin.com/in/nazmul-hasan-sami-ai-marketing)
